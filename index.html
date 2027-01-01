@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <script>document.documentElement.className = "js";</script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0E0E10">
     <title>Brightlane Creative | Creative, Digital Marketing &amp; Technology Agency</title>
@@ -10,6 +11,10 @@
     <meta property="og:title" content="Brightlane Creative | Ideas into Impact">
     <meta property="og:description" content="Creative thinking, digital possibilities and clear direction for ambitious businesses.">
     <meta property="og:image" content="https://brightlanecreative.co.uk/assets/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Brightlane Creative: ideas into impact">
+    <meta property="og:url" content="https://brightlanecreative.co.uk/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Brightlane Creative | Ideas into Impact">
     <meta name="twitter:description" content="Creative thinking, digital possibilities and clear direction for ambitious businesses.">
@@ -17,6 +22,7 @@
       {"@context":"https://schema.org","@type":"Organization","name":"Brightlane Creative","description":"A creative, digital marketing and technology agency helping businesses establish their brands, strengthen their digital presence and turn ideas into meaningful results."}
     </script>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -30,7 +36,7 @@
     <header class="site-header" id="site-header">
       <div class="nav-shell">
         <a class="brand-lockup" href="#home" aria-label="Brightlane Creative, home">
-          <img src="/assets/logo-horizontal.png" alt="Brightlane Creative">
+          <img src="/assets/logo-horizontal.png" alt="Brightlane Creative" width="1370" height="420">
         </a>
         <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">
           <span></span><span></span>
@@ -52,7 +58,7 @@
         <div class="hero-shell">
           <div class="hero-copy">
             <p class="eyebrow hero-eyebrow"><span class="eyebrow-rule"></span> Creative · Digital · Technology</p>
-            <h1 id="hero-title"><span>Creative</span><span>thinking.</span><span class="headline-second">Digital <em>possibilities.</em></span><span class="headline-last">Real <em>impact.</em></span></h1>
+            <h1 id="hero-title"><span>Creative </span><span>thinking. </span><span class="headline-second">Digital <em>possibilities.</em> </span><span class="headline-last">Real <em>impact.</em></span></h1>
             <p class="hero-intro">We bring creativity, strategy and technology together to help ambitious businesses build their brands, grow their presence and move forward.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="#services">Explore our services <span aria-hidden="true">↗</span></a>
@@ -129,6 +135,7 @@
             </div>
           </div>
           <div class="services-list" id="services-list" aria-live="off"></div>
+          <noscript><ul class="noscript-list"><li>Social Media Strategy</li><li>Content Creation & Design</li><li>Short-form Video</li><li>Copywriting</li><li>Logo & Brand Design</li><li>Website & Custom Software Development</li><li>Launch & Campaign Packages</li><li>Ongoing Social Media Management</li></ul></noscript>
           <div class="services-tail">
             <span>01 — 08</span>
             <p>Thinking across disciplines.<br>Making every detail count.</p>
@@ -149,6 +156,7 @@
             <p>Good work should feel distinctive and do something useful. We bring the right people and perspectives together to make that happen.</p>
           </div>
           <div class="principles-grid" id="principles-list"></div>
+          <noscript><p class="noscript-note">Turn on JavaScript to see this section.</p></noscript>
         </div>
       </section>
 
@@ -163,6 +171,7 @@
           </div>
           <div class="work-filters" id="work-filters" aria-label="Filter concept studies"></div>
           <div class="work-grid" id="work-grid"></div>
+          <noscript><p class="noscript-note">Turn on JavaScript to see this section.</p></noscript>
           <p class="sr-only" id="work-filter-status" role="status" aria-live="polite"></p>
           <p class="work-disclaimer">All projects shown are fictional concept studies created to demonstrate creative directions.</p>
         </div>
@@ -177,6 +186,7 @@
             <span class="process-aside">THE BRIGHTLANE WAY<br><b>→</b> A path with purpose</span>
           </div>
           <div class="timeline reveal" id="timeline"></div>
+          <noscript><p class="noscript-note">Turn on JavaScript to see this section.</p></noscript>
         </div>
       </section>
 
@@ -209,19 +219,21 @@
             <p>Tell us what you’re working toward. We’ll start with a conversation and find the clearest way forward.</p>
             <div class="contact-marker"><span>BRIGHTLANE CREATIVE</span><span>IDEAS INTO IMPACT.</span></div>
           </div>
-          <form class="contact-form reveal" id="contact-form" novalidate>
+          <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/xvkryyje" method="post">
+            <input type="hidden" name="_subject" value="New enquiry from brightlanecreative.co.uk">
+            <div class="form-trap" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
             <div class="form-row">
-              <label>Full name <span aria-hidden="true">*</span><input name="name" autocomplete="name" required></label>
-              <label>Email address <span aria-hidden="true">*</span><input name="email" type="email" autocomplete="email" required></label>
+              <label>Full name <span aria-hidden="true">*</span><input name="name" autocomplete="name" maxlength="100" required></label>
+              <label>Email address <span aria-hidden="true">*</span><input name="email" type="email" autocomplete="email" maxlength="200" required></label>
             </div>
             <div class="form-row">
-              <label>Company name<input name="company" autocomplete="organization"></label>
-              <label>Service required <span aria-hidden="true">*</span><select name="service" id="service-select" required><option value="">Choose a service</option></select></label>
+              <label>Company name<input name="company" autocomplete="organization" maxlength="150"></label>
+              <label>Service required <span aria-hidden="true">*</span><select name="service" id="service-select" required><option value="">Choose a service</option><option>Social Media Strategy</option><option>Content Creation &amp; Design</option><option>Short-form Video</option><option>Copywriting</option><option>Logo &amp; Brand Design</option><option>Website &amp; Custom Software Development</option><option>Launch &amp; Campaign Packages</option><option>Ongoing Social Media Management</option><option>Not sure yet</option></select></label>
             </div>
             <label>Estimated project budget <span class="optional">(optional)</span>
-              <input name="budget" type="text" autocomplete="off" placeholder="Add a range, or enter “not sure yet”">
+              <input name="budget" type="text" autocomplete="off" maxlength="100" placeholder="Add a range, or enter “not sure yet”">
             </label>
-            <label>Tell us about your project <span aria-hidden="true">*</span><textarea name="message" rows="4" required placeholder="A little about the idea, the challenge or where you want to go…"></textarea></label>
+            <label>Tell us about your project <span aria-hidden="true">*</span><textarea name="message" rows="4" maxlength="5000" required placeholder="A little about the idea, the challenge or where you want to go…"></textarea></label>
             <div class="form-submit-row">
               <button class="button button-primary" type="submit" id="submit-button">Send enquiry <span aria-hidden="true">↗</span></button>
               <p class="form-note">Fields marked <span aria-hidden="true">*</span> are required.</p>
@@ -236,7 +248,7 @@
       <div class="section-wrap">
         <div class="footer-main">
           <div class="footer-brand">
-            <a class="brand-lockup" href="#home" aria-label="Brightlane Creative, back to top"><img src="/assets/logo-horizontal.png" alt="Brightlane Creative"></a>
+            <a class="brand-lockup" href="#home" aria-label="Brightlane Creative, back to top"><img src="/assets/logo-horizontal.png" alt="Brightlane Creative" width="1370" height="420"></a>
             <p>Creative, digital and technology thinking for businesses ready to move forward.</p>
           </div>
           <div class="footer-column">

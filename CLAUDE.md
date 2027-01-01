@@ -36,6 +36,8 @@ node --check site-config.js
 
 - Page title, meta description, `og:title`, `og:description` (`seo`)
 - Navigation links (`navigation`), tagline and footer summary (`company`)
+- Service names in the contact form `<select>` and the `<noscript>` services list (`services`)
+- The form `action` URL (`company.contactEndpoint`), used only without JavaScript
 
 These are only in `index.html` and do not follow the config: Twitter card tags, JSON-LD organization block, footer "Explore" and "Our services" links, and the service counts (`02 / 08`, `01 — 08`).
 
@@ -44,8 +46,8 @@ These are only in `index.html` and do not follow the config: Twitter card tags, 
 - A project's `category` must exactly match an entry in `projectCategories`, or its filter will not show it. The screen-reader filter message assumes one project per category ("study", singular).
 - A project's `type` selects a hand-built CSS illustration in `makeProject()` (`identity`, `social`, `website`, `campaign`; anything else falls back to `content`). A new type needs a branch there plus `.project-art-<type>` styles. `color` maps to `.project-tone-<color>`, and `id` must be unique because the dialog looks projects up by it.
 - Project serials are built as `"BL / 0" + n`, so a tenth project would read `BL / 010`.
-- A service's `span` (`wide` or `standard`) controls its grid width. Service titles also populate the contact form's `<select>`.
-- Elements with `.reveal` are invisible until `observeReveals()` adds `.is-visible`. Call it on any container you inject after page load.
+- A service's `span` (`wide` or `standard`) controls its grid width. Service titles also populate the contact form's `<select>`, followed by "Not sure yet".
+- With JavaScript on (`html.js`), elements with `.reveal` are invisible until `observeReveals()` adds `.is-visible`. Call it on any container you inject after page load.
 - The init calls at the bottom of `app.js` are order-dependent: `setupNavigation()` collects the links that `renderNavigation()` created.
 
 ### Conventions

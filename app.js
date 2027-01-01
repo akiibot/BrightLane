@@ -58,6 +58,8 @@
     var list = document.getElementById("services-list");
     var select = document.getElementById("service-select");
     if (!list) return;
+    // The HTML holds a static copy of the options for visitors without JavaScript.
+    while (select.options.length > 1) select.remove(1);
     services.forEach(function (item) {
       list.appendChild(makeService(item));
       var option = document.createElement("option");
@@ -65,6 +67,7 @@
       option.textContent = item.title;
       select.appendChild(option);
     });
+    select.appendChild(element("option", "", "Not sure yet"));
   }
 
   function renderPrinciples() {
@@ -128,7 +131,7 @@
       art.appendChild(element("span", "campaign-hill hill-one"));
       art.appendChild(element("span", "campaign-hill hill-two"));
       art.appendChild(lineText("campaign-copy", ["Out there,", "is where."]));
-      art.appendChild(element("span", "campaign-label", "A FIELD NOTE / 2025"));
+      art.appendChild(element("span", "campaign-label", "A FIELD NOTE / 01"));
     } else {
       art.appendChild(element("span", "content-disc disc-one"));
       art.appendChild(element("span", "content-disc disc-two"));
@@ -221,7 +224,12 @@
     var toggle = document.querySelector(".menu-toggle");
     var nav = document.getElementById("site-nav");
     var navLinks = nav.querySelectorAll("a");
+    var background = document.querySelectorAll("main, .site-footer, .skip-link, .site-header .brand-lockup");
+    function setBackgroundInert(value) {
+      background.forEach(function (node) { node.inert = value; });
+    }
     function closeMenu() {
+      setBackgroundInert(false);
       toggle.setAttribute("aria-expanded", "false");
       toggle.setAttribute("aria-label", "Open navigation menu");
       nav.classList.remove("is-open");
@@ -233,6 +241,10 @@
       toggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
       nav.classList.toggle("is-open", open);
       document.body.classList.toggle("menu-open", open);
+      setBackgroundInert(open);
+    });
+    window.matchMedia("(max-width: 760px)").addEventListener("change", function (event) {
+      if (!event.matches) closeMenu();
     });
     navLinks.forEach(function (link) {
       link.addEventListener("click", closeMenu);
@@ -301,6 +313,8 @@
     var status = document.getElementById("form-status");
     var button = document.getElementById("submit-button");
     var endpoint = site.company && site.company.contactEndpoint;
+    // Use the custom messages when scripts run; native validation covers the no-JS case.
+    form.noValidate = true;
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       status.className = "form-status";
