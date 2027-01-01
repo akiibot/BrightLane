@@ -4,7 +4,7 @@ window.BRIGHTLANE = {
     name: "Brightlane Creative",
     tagline: "Ideas into Impact.",
     summary: "Creative, digital and technology thinking for businesses ready to move forward.",
-    siteUrl: "",
+    siteUrl: "https://brightlanecreative.co.uk",
     contactEndpoint: "https://formspree.io/f/xvkryyje",
     socialLinks: []
   },
