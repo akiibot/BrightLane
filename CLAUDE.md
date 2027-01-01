@@ -58,6 +58,6 @@ These are only in `index.html` and do not follow the config: Twitter card tags, 
 - The projects are fictional concept studies and are labelled as such in the cards, dialog and section copy. Keep those labels, and do not invent clients, results or social profile links.
 - If `company.contactEndpoint` is empty, the form validates and then reports that nothing was sent. Keep it that way: it must not show success without a successful response. The endpoint receives a JSON POST of `name`, `email`, `company`, `service`, `budget`, `message`, taken from the form field names.
 
-## Before launch
+## Deployment
 
-`company.contactEndpoint` is set to a Formspree form. `company.siteUrl` and `company.socialLinks` are still empty. Setting `siteUrl` makes `app.js` add the canonical link and absolute `og:image`, but the `og:image` value in `index.html` must also be set by hand for crawlers that do not run JavaScript. `sitemap.xml` is an empty placeholder and `robots.txt` needs the sitemap URL once the domain is known.
+The site is live at https://brightlanecreative.co.uk, hosted on Vercel (project `brightlane`), which deploys on every push to `main`. `.vercelignore` keeps the docs and macOS launcher off the site. DNS is at Namecheap; `www` redirects to the bare domain. If the domain changes, update `company.siteUrl`, the `og:image` value in `index.html` (for crawlers that do not run JavaScript), `sitemap.xml` and `robots.txt`. `company.contactEndpoint` is a Formspree form; `company.socialLinks` is still empty.
