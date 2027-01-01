@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Add an absolute sitemap URL after the production domain is confirmed.
