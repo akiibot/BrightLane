@@ -281,6 +281,9 @@ button { color: inherit; }
 .contact-copy .display-heading { font-size: clamp(49px, 6.1vw, 80px); }
 .contact-copy .display-heading em { color: var(--amber); }
 .contact-copy > p:not(.eyebrow) { max-width: 360px; margin: 24px 0 0; color: rgba(243,238,228,.69); font-size: 14px; line-height: 1.8; }
+.contact-copy > p.contact-email { margin-top: 16px; }
+.email-link { display: inline-block; padding: 12px 0; color: var(--amber); font-size: 14px; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.footer-email { margin-top: 8px; font-size: 12px; }
 .contact-marker { display: flex; flex-direction: column; gap: 6px; margin-top: 76px; color: rgba(243,238,228,.66); font-size: 11px; font-weight: 700; letter-spacing: .17em; }
 .contact-marker span:first-child { color: var(--amber); }
 .contact-form { padding-top: 7px; }
